@@ -1,7 +1,7 @@
 export default function VideoStream({ streamUrl }) {
     return (
       <div style={{ textAlign: "center" }}>
-        <h2>Live MJPEG Stream</h2>
+        <h2>Camera 1</h2>
   
         <img
           src={streamUrl}
@@ -16,4 +16,5 @@ export default function VideoStream({ streamUrl }) {
       </div>
     );
   }
+
   
